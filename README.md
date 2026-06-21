@@ -7,7 +7,7 @@ A compact ESP32 project that reads NFC/RFID tag UIDs and sends them over BLE as 
 
 
 
-<img src="IMG_0.JPG" width="50%"><img src="IMG_1.JPG" width="50%">
+<img src="images/IMG_0.JPG" width="50%"><img src="images/IMG_1.JPG" width="50%">
 
 
 ## Features
@@ -52,7 +52,7 @@ Install both via **Arduino IDE → Sketh → Include Library → Add .ZIP librar
 ### Installation
 1. Clone the repository:
 ```bash
-git clone https://github.com/frapjega/NFC_reader.git
+git clone https://github.com/frapjega/NFC-reader.git
 cd NFC_reader
 ```
 2. Open `NFC_reader.ino` in Arduino IDE.
